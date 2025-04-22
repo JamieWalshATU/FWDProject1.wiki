@@ -7,7 +7,7 @@ Welcome to the FWDProject1 GitHub Wiki. This site provides detailed breakdowns o
 
 ## Components
 - [PdfParserComponent](pdfParser.md)
-- [CourseCreatePage](Course Create Breakdown)
+- [CourseCreatePage](course-create.md)
 - [CourseDetailsPage](course-details.md)
 - [DashboardComponent](dashboard.md)
 - [EditImageComponent](edit-image.md)
